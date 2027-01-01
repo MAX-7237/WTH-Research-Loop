@@ -1,0 +1,11 @@
+*.lnk
+资源映射.json
+__pycache__/
+*.pyc
+.env*
+*.key
+*.pem
+*AccessKey*
+协作记录/
+科研进展.html
+runs/

@@ -1,0 +1,66 @@
+﻿name,category,source,owner,agents
+ccf-humanization,01 CCF 科研流程,Codex/ccf-skill/ccf-humanization/SKILL.md,全员,"文献调研与创新-Agent,科研总控与审稿-Agent,实验设计与工程-Agent,论文写作与绘图-Agent"
+ccf-common,01 CCF 科研流程,Codex/ccf-skill/ccf-common/SKILL.md,全员,"文献调研与创新-Agent,科研总控与审稿-Agent,实验设计与工程-Agent,论文写作与绘图-Agent"
+ccf-experiment-designer,01 CCF 科研流程,Codex/ccf-skill/ccf-experiment-designer/SKILL.md,实验设计与工程-Agent,"实验设计与工程-Agent,文献调研与创新-Agent"
+ccf-research-engineer,01 CCF 科研流程,Codex/ccf-skill/ccf-research-engineer/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+ccf-integrity-auditor,01 CCF 科研流程,Codex/ccf-skill/ccf-integrity-auditor/SKILL.md,科研总控与审稿-Agent,"科研总控与审稿-Agent,实验设计与工程-Agent"
+ablation-planner,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/ablation-planner/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+ablation-planner,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/ablation-planner/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+agent-sdk-create-agent,09 其他本地工具,Agents/agent-sdk-create-agent/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+aihc-dashboard,03 GPU 与实验管理,Codex/aihc-dashboard/SKILL.md,科研总控与审稿-Agent,"科研总控与审稿-Agent,实验设计与工程-Agent"
+aihc-queue-submit,03 GPU 与实验管理,Codex/aihc-queue-submit/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+aihc-train22-monitor,03 GPU 与实验管理,Codex/aihc-train22-monitor/SKILL.md,科研总控与审稿-Agent,"科研总控与审稿-Agent,实验设计与工程-Agent"
+analyze-results,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/analyze-results/SKILL.md,实验设计与工程-Agent,"实验设计与工程-Agent,论文写作与绘图-Agent"
+analyze-results,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/analyze-results/SKILL.md,实验设计与工程-Agent,"实验设计与工程-Agent,论文写作与绘图-Agent"
+dse-loop,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/dse-loop/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+dse-loop,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/dse-loop/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+experiment-audit,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/experiment-audit/SKILL.md,实验设计与工程-Agent,"实验设计与工程-Agent,科研总控与审稿-Agent"
+experiment-audit,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/experiment-audit/SKILL.md,实验设计与工程-Agent,"实验设计与工程-Agent,科研总控与审稿-Agent"
+experiment-bridge,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/experiment-bridge/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+experiment-bridge,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/experiment-bridge/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+experiment-plan,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/experiment-plan/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+experiment-plan,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/experiment-plan/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+experiment-queue,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/experiment-queue/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+experiment-queue,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/experiment-queue/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+github-personal-private-repo,04 服务器与网络,Codex/github-personal-private-repo/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+imbo,02 自主科研套件,Codex/auto-research-skills/imbo/SKILL.md,科研总控与审稿-Agent,"科研总控与审稿-Agent,文献调研与创新-Agent,实验设计与工程-Agent,论文写作与绘图-Agent"
+imbo,08 总控与自动化,Project/imbo/SKILL.md,科研总控与审稿-Agent,"科研总控与审稿-Agent,文献调研与创新-Agent,实验设计与工程-Agent,论文写作与绘图-Agent"
+lark-drive,07 飞书协作,Agents/lark-drive/SKILL.md,科研总控与审稿-Agent,"科研总控与审稿-Agent,文献调研与创新-Agent,实验设计与工程-Agent,论文写作与绘图-Agent"
+lark-sheets,07 飞书协作,Agents/lark-sheets/SKILL.md,科研总控与审稿-Agent,"科研总控与审稿-Agent,实验设计与工程-Agent,论文写作与绘图-Agent"
+monitor-experiment,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/monitor-experiment/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+monitor-experiment,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/monitor-experiment/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+more-AIHC-skill,03 GPU 与实验管理,Codex/more-AIHC-skill/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+nature-data,02 自主科研套件,Codex/auto-research-skills/wth-nature-skills/skills/nature-data/SKILL.md,实验设计与工程-Agent,"实验设计与工程-Agent,文献调研与创新-Agent"
+nature-experiment-log,02 自主科研套件,Codex/auto-research-skills/wth-nature-skills/skills/nature-experiment-log/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+nature-shared,02 自主科研套件,Codex/auto-research-skills/wth-nature-skills/skills/nature-shared/SKILL.md,科研总控与审稿-Agent,"科研总控与审稿-Agent,文献调研与创新-Agent,实验设计与工程-Agent,论文写作与绘图-Agent"
+nature-statistics,02 自主科研套件,Codex/auto-research-skills/wth-nature-skills/skills/nature-statistics/SKILL.md,实验设计与工程-Agent,"实验设计与工程-Agent,文献调研与创新-Agent"
+new-repo,09 其他本地工具,Agents/new-repo/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+openai-docs,09 其他本地工具,Codex/.system/openai-docs/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+openvpn-skill,04 服务器与网络,Codex/openvpn-skill/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+research-loop,02 自主科研套件,Codex/auto-research-skills/research-loop/SKILL.md,科研总控与审稿-Agent,"科研总控与审稿-Agent,文献调研与创新-Agent,实验设计与工程-Agent,论文写作与绘图-Agent"
+research-loop,08 总控与自动化,Project/research-loop/SKILL.md,科研总控与审稿-Agent,"科研总控与审稿-Agent,文献调研与创新-Agent,实验设计与工程-Agent,论文写作与绘图-Agent"
+result-to-claim,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/result-to-claim/SKILL.md,论文写作与绘图-Agent,"论文写作与绘图-Agent,科研总控与审稿-Agent,实验设计与工程-Agent"
+result-to-claim,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/result-to-claim/SKILL.md,论文写作与绘图-Agent,"论文写作与绘图-Agent,科研总控与审稿-Agent,实验设计与工程-Agent"
+review,08 总控与自动化,Agents/review/SKILL.md,实验设计与工程-Agent,"实验设计与工程-Agent,科研总控与审稿-Agent"
+run-experiment,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/run-experiment/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+run-experiment,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/run-experiment/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+scale2act-aihc,03 GPU 与实验管理,Codex/scale2act-aihc/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+sdk,09 其他本地工具,Agents/sdk/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+serverless-modal,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/serverless-modal/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+serverless-modal,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/serverless-modal/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+shell,09 其他本地工具,Agents/shell/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+split-to-prs,09 其他本地工具,Agents/split-to-prs/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+ssh-aaai-gyc,04 服务器与网络,Codex/ssh-aaai-gyc/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+ssh-h100,04 服务器与网络,Codex/ssh-h100/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+story-and-experiments,02 自主科研套件,Codex/auto-research-skills/insight-research-skills/skills/story-and-experiments/SKILL.md,文献调研与创新-Agent,"文献调研与创新-Agent,论文写作与绘图-Agent,实验设计与工程-Agent"
+system-profile,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/system-profile/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+system-profile,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/system-profile/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+training-check,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/training-check/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+training-check,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/training-check/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+vast-gpu,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/vast-gpu/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+vast-gpu,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/vast-gpu/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+visualize,06 绘图与汇报,Agents/visualize/SKILL.md,论文写作与绘图-Agent,"论文写作与绘图-Agent,实验设计与工程-Agent"
+vpn-network-check,04 服务器与网络,Codex/vpn-network-check/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+web-debug-search,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/web-debug-search/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+web-debug-search,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/web-debug-search/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent
+wth-jiankong,03 GPU 与实验管理,Codex/wth-jiankong/SKILL.md,实验设计与工程-Agent,实验设计与工程-Agent

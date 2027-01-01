@@ -1,0 +1,133 @@
+﻿name,category,source,owner,agents
+ccf-humanization,01 CCF 科研流程,Codex/ccf-skill/ccf-humanization/SKILL.md,全员,"文献调研与创新-Agent,科研总控与审稿-Agent,实验设计与工程-Agent,论文写作与绘图-Agent"
+ccf-common,01 CCF 科研流程,Codex/ccf-skill/ccf-common/SKILL.md,全员,"文献调研与创新-Agent,科研总控与审稿-Agent,实验设计与工程-Agent,论文写作与绘图-Agent"
+ccf-pipeline-orchestrator,01 CCF 科研流程,Codex/ccf-skill/ccf-pipeline-orchestrator/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+ccf-project-scaffolder,01 CCF 科研流程,Codex/ccf-skill/ccf-project-scaffolder/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+ccf-idea-reviewer,01 CCF 科研流程,Codex/ccf-skill/ccf-idea-reviewer/SKILL.md,科研总控与审稿-Agent,"科研总控与审稿-Agent,文献调研与创新-Agent"
+ccf-paper-reviewer,01 CCF 科研流程,Codex/ccf-skill/ccf-paper-reviewer/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+ccf-integrity-auditor,01 CCF 科研流程,Codex/ccf-skill/ccf-integrity-auditor/SKILL.md,科研总控与审稿-Agent,"科研总控与审稿-Agent,实验设计与工程-Agent"
+ccf-submission-checker,01 CCF 科研流程,Codex/ccf-skill/ccf-submission-checker/SKILL.md,科研总控与审稿-Agent,"科研总控与审稿-Agent,论文写作与绘图-Agent"
+ccf-skill-forger,01 CCF 科研流程,Codex/ccf-skill/ccf-skill-forger/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+T-Harness,08 总控与自动化,Harness/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+academic-research-suite,00 文献调研,Codex/academic-research-suite/SKILL.md,文献调研与创新-Agent,"文献调研与创新-Agent,论文写作与绘图-Agent,科研总控与审稿-Agent"
+aihc-dashboard,03 GPU 与实验管理,Codex/aihc-dashboard/SKILL.md,科研总控与审稿-Agent,"科研总控与审稿-Agent,实验设计与工程-Agent"
+aihc-train22-monitor,03 GPU 与实验管理,Codex/aihc-train22-monitor/SKILL.md,科研总控与审稿-Agent,"科研总控与审稿-Agent,实验设计与工程-Agent"
+auto-paper-improvement-loop,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/auto-paper-improvement-loop/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+auto-paper-improvement-loop,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex-claude-review/auto-paper-improvement-loop/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+auto-paper-improvement-loop,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex-gemini-review/auto-paper-improvement-loop/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+auto-paper-improvement-loop,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/auto-paper-improvement-loop/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+auto-review-loop,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/auto-review-loop/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+auto-review-loop,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex-claude-review/auto-review-loop/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+auto-review-loop,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex-gemini-review/auto-review-loop/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+auto-review-loop,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/auto-review-loop/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+auto-review-loop-llm,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/auto-review-loop-llm/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+auto-review-loop-llm,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/auto-review-loop-llm/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+auto-review-loop-minimax,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/auto-review-loop-minimax/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+auto-review-loop-minimax,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/auto-review-loop-minimax/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+automate,08 总控与自动化,Agents/automate/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+autopilot,08 总控与自动化,Agents/autopilot/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+cigarball-anti-defensive,05 学术写作与投稿,Codex/cigarball-anti-defensive/SKILL.md,论文写作与绘图-Agent,"论文写作与绘图-Agent,科研总控与审稿-Agent"
+cigarball-writing,05 学术写作与投稿,Codex/cigarball-writing/SKILL.md,论文写作与绘图-Agent,"论文写作与绘图-Agent,科研总控与审稿-Agent"
+citation-audit,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/citation-audit/SKILL.md,论文写作与绘图-Agent,"论文写作与绘图-Agent,文献调研与创新-Agent,科研总控与审稿-Agent"
+citation-audit,00 文献调研,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/citation-audit/SKILL.md,论文写作与绘图-Agent,"论文写作与绘图-Agent,文献调研与创新-Agent,科研总控与审稿-Agent"
+citation-crosscheck,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/citation-crosscheck/SKILL.md,论文写作与绘图-Agent,"论文写作与绘图-Agent,文献调研与创新-Agent,科研总控与审稿-Agent"
+citation-crosscheck,00 文献调研,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/citation-crosscheck/SKILL.md,论文写作与绘图-Agent,"论文写作与绘图-Agent,文献调研与创新-Agent,科研总控与审稿-Agent"
+comm-lit-review,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/comm-lit-review/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+comm-lit-review,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/comm-lit-review/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+create-hook,08 总控与自动化,Agents/create-hook/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+create-rule,09 其他本地工具,Agents/create-rule/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+create-skill,09 其他本地工具,Agents/create-skill/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+create-statusline,09 其他本地工具,Codex/.system/create-statusline/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+create-subagent,08 总控与自动化,Agents/create-subagent/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+experiment-audit,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/experiment-audit/SKILL.md,实验设计与工程-Agent,"实验设计与工程-Agent,科研总控与审稿-Agent"
+experiment-audit,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/experiment-audit/SKILL.md,实验设计与工程-Agent,"实验设计与工程-Agent,科研总控与审稿-Agent"
+feishu-notify,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/feishu-notify/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+feishu-notify,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/feishu-notify/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+goal,08 总控与自动化,Agents/goal/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+imbo,02 自主科研套件,Codex/auto-research-skills/imbo/SKILL.md,科研总控与审稿-Agent,"科研总控与审稿-Agent,文献调研与创新-Agent,实验设计与工程-Agent,论文写作与绘图-Agent"
+imbo,08 总控与自动化,Project/imbo/SKILL.md,科研总控与审稿-Agent,"科研总控与审稿-Agent,文献调研与创新-Agent,实验设计与工程-Agent,论文写作与绘图-Agent"
+integrity-forensics,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/integrity-forensics/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+integrity-forensics,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/integrity-forensics/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+interview-cheatsheet,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/interview-cheatsheet/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+interview-cheatsheet,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/interview-cheatsheet/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+lark-approval,07 飞书协作,Agents/lark-approval/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+lark-apps,07 飞书协作,Agents/lark-apps/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+lark-attendance,07 飞书协作,Agents/lark-attendance/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+lark-base,07 飞书协作,Agents/lark-base/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+lark-calendar,07 飞书协作,Agents/lark-calendar/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+lark-contact,07 飞书协作,Agents/lark-contact/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+lark-doc,07 飞书协作,Agents/lark-doc/SKILL.md,科研总控与审稿-Agent,"科研总控与审稿-Agent,文献调研与创新-Agent,论文写作与绘图-Agent"
+lark-drive,07 飞书协作,Agents/lark-drive/SKILL.md,科研总控与审稿-Agent,"科研总控与审稿-Agent,文献调研与创新-Agent,实验设计与工程-Agent,论文写作与绘图-Agent"
+lark-event,07 飞书协作,Agents/lark-event/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+lark-im,07 飞书协作,Agents/lark-im/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+lark-mail,07 飞书协作,Agents/lark-mail/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+lark-markdown,07 飞书协作,Agents/lark-markdown/SKILL.md,科研总控与审稿-Agent,"科研总控与审稿-Agent,文献调研与创新-Agent,论文写作与绘图-Agent"
+lark-minutes,07 飞书协作,Agents/lark-minutes/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+lark-okr,07 飞书协作,Agents/lark-okr/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+lark-openapi-explorer,07 飞书协作,Agents/lark-openapi-explorer/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+lark-shared,07 飞书协作,Agents/lark-shared/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+lark-sheets,07 飞书协作,Agents/lark-sheets/SKILL.md,科研总控与审稿-Agent,"科研总控与审稿-Agent,实验设计与工程-Agent,论文写作与绘图-Agent"
+lark-skill-maker,07 飞书协作,Agents/lark-skill-maker/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+lark-task,07 飞书协作,Agents/lark-task/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+lark-vc,07 飞书协作,Agents/lark-vc/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+lark-vc-agent,07 飞书协作,Agents/lark-vc-agent/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+lark-wiki,07 飞书协作,Agents/lark-wiki/SKILL.md,科研总控与审稿-Agent,"科研总控与审稿-Agent,文献调研与创新-Agent,论文写作与绘图-Agent"
+lark-workflow-meeting-summary,07 飞书协作,Agents/lark-workflow-meeting-summary/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+lark-workflow-standup-report,07 飞书协作,Agents/lark-workflow-standup-report/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+loop,08 总控与自动化,Agents/loop/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+match-settings-to-the-task,09 其他本地工具,Codex/.system/match-settings-to-the-task/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+meta-apply,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/meta-apply/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+meta-apply,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/meta-apply/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+meta-optimize,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/meta-optimize/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+meta-optimize,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/meta-optimize/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+migrate-to-skills,09 其他本地工具,Agents/migrate-to-skills/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+mock-review,02 自主科研套件,Codex/auto-research-skills/insight-research-skills/skills/mock-review/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+nature-reviewer,02 自主科研套件,Codex/auto-research-skills/wth-nature-skills/skills/nature-reviewer/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+nature-shared,02 自主科研套件,Codex/auto-research-skills/wth-nature-skills/skills/nature-shared/SKILL.md,科研总控与审稿-Agent,"科研总控与审稿-Agent,文献调研与创新-Agent,实验设计与工程-Agent,论文写作与绘图-Agent"
+onboard,09 其他本地工具,Agents/onboard/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+origin,09 其他本地工具,Agents/origin/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+overleaf-workflow,05 学术写作与投稿,Codex/overleaf-workflow/SKILL.md,论文写作与绘图-Agent,"论文写作与绘图-Agent,科研总控与审稿-Agent"
+paper-claim-audit,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/paper-claim-audit/SKILL.md,科研总控与审稿-Agent,"科研总控与审稿-Agent,论文写作与绘图-Agent"
+paper-claim-audit,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/paper-claim-audit/SKILL.md,科研总控与审稿-Agent,"科研总控与审稿-Agent,论文写作与绘图-Agent"
+patent-pipeline,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/patent-pipeline/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+patent-pipeline,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/patent-pipeline/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+patent-review,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/patent-review/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+patent-review,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/patent-review/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+proof-checker,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/proof-checker/SKILL.md,文献调研与创新-Agent,"文献调研与创新-Agent,科研总控与审稿-Agent"
+proof-checker,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/proof-checker/SKILL.md,文献调研与创新-Agent,"文献调研与创新-Agent,科研总控与审稿-Agent"
+proof-orchestrator,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/proof-orchestrator/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+proof-orchestrator,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/proof-orchestrator/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+qzcli,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/qzcli/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+qzcli,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/qzcli/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+rename-chat,09 其他本地工具,Agents/rename-chat/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+research-loop,02 自主科研套件,Codex/auto-research-skills/research-loop/SKILL.md,科研总控与审稿-Agent,"科研总控与审稿-Agent,文献调研与创新-Agent,实验设计与工程-Agent,论文写作与绘图-Agent"
+research-loop,08 总控与自动化,Project/research-loop/SKILL.md,科研总控与审稿-Agent,"科研总控与审稿-Agent,文献调研与创新-Agent,实验设计与工程-Agent,论文写作与绘图-Agent"
+research-pipeline,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/research-pipeline/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+research-pipeline,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/research-pipeline/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+research-refine,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/research-refine/SKILL.md,文献调研与创新-Agent,"文献调研与创新-Agent,科研总控与审稿-Agent"
+research-refine,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex-claude-review/research-refine/SKILL.md,文献调研与创新-Agent,"文献调研与创新-Agent,科研总控与审稿-Agent"
+research-refine,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex-gemini-review/research-refine/SKILL.md,文献调研与创新-Agent,"文献调研与创新-Agent,科研总控与审稿-Agent"
+research-refine,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/research-refine/SKILL.md,文献调研与创新-Agent,"文献调研与创新-Agent,科研总控与审稿-Agent"
+research-refine-pipeline,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/research-refine-pipeline/SKILL.md,科研总控与审稿-Agent,"科研总控与审稿-Agent,文献调研与创新-Agent"
+research-refine-pipeline,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/research-refine-pipeline/SKILL.md,科研总控与审稿-Agent,"科研总控与审稿-Agent,文献调研与创新-Agent"
+research-review,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/research-review/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+research-review,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex-claude-review/research-review/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+research-review,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex-gemini-review/research-review/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+research-review,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/research-review/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+research-wiki,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/research-wiki/SKILL.md,文献调研与创新-Agent,"文献调研与创新-Agent,科研总控与审稿-Agent"
+research-wiki,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/research-wiki/SKILL.md,文献调研与创新-Agent,"文献调研与创新-Agent,科研总控与审稿-Agent"
+resubmit-pipeline,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/resubmit-pipeline/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+resubmit-pipeline,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/resubmit-pipeline/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+result-to-claim,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/result-to-claim/SKILL.md,论文写作与绘图-Agent,"论文写作与绘图-Agent,科研总控与审稿-Agent,实验设计与工程-Agent"
+result-to-claim,02 自主科研套件,Codex/auto-research-skills/Auto-claude-code-research-in-sleep/skills/skills-codex/result-to-claim/SKILL.md,论文写作与绘图-Agent,"论文写作与绘图-Agent,科研总控与审稿-Agent,实验设计与工程-Agent"
+review,08 总控与自动化,Agents/review/SKILL.md,实验设计与工程-Agent,"实验设计与工程-Agent,科研总控与审稿-Agent"
+review-agent,09 其他本地工具,Codex/.system/review-agent/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+review-bugbot,09 其他本地工具,Agents/review-bugbot/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+review-security,09 其他本地工具,Agents/review-security/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+share,09 其他本地工具,Agents/share/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+shuishan-ime,09 其他本地工具,Codex/shuishan-ime/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+skill-creator,09 其他本地工具,Codex/.system/skill-creator/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+skill-installer,09 其他本地工具,Codex/.system/skill-installer/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+statusline,09 其他本地工具,Agents/statusline/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+update-cli-config,09 其他本地工具,Agents/update-cli-config/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
+update-cursor-settings,09 其他本地工具,Agents/update-cursor-settings/SKILL.md,科研总控与审稿-Agent,科研总控与审稿-Agent
