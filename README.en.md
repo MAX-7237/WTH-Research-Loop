@@ -4,6 +4,8 @@
 
 Coordinate a research lead, literature reviewer, experimenter and paper author through a shared directory. Each round preserves its decisions and evidence. A local HTML dashboard summarizes the research question, progress and results.
 
+![WTH Research Loop](WTH-Research-Loop.png)
+
 ## Try it locally
 
 Use Python 3.10+ on a filesystem with hard links. No external packages or accounts are required for the demo.

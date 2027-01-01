@@ -56,36 +56,6 @@ AIHC_PROFILE =
 
 打开 WORKSPACE 下的 科研进展.html，按时间倒序查看所有轮次，可搜索论文、实验、Idea 和结论，点击文件名查看证据。初始化、交付、协作任务变化和换轮时自动生成。打开页面空闲时每分钟刷新。旧项目用 python workspace.py WORKSPACE dashboard 重建，无需 init。仅在本机或工作区生成，不上传。远端看板可通过远程编辑器预览。
 
-## 科研架构
-
-
-
-
-```mermaid
-flowchart TB
-  U["启动指令 · WORKSPACE 必填 · TOPIC 和算力可选"] --> L
-  subgraph A["CCF-A · 四个角色持续协作"]
-    L["科研总控与审稿<br/>选题 · 派发 · 复审"] <--> W[("共享 Workspace<br/>成果 · 收件箱 · 版本记录")]
-    W <--> B["文献调研与创新 · P0<br/>追踪论文 · 提出假设"]
-    W <--> E["实验设计与工程<br/>训练评测 · 失败分析"]
-    W <--> P["论文写作与绘图<br/>检查主张 · 更新图表"]
-    B <-->|方案与失败案例| E
-    E <-->|结果与补实验| P
-  end
-  E --> R{"本次算力授权"}
-  R -->|默认| C["仅 CPU"]
-  R -->|指定主机| D["开发机"]
-  R -->|队列、卡数、时长齐全| G["AIHC · 提交前检查"]
-  classDef core fill:#153657,color:#fff,stroke:#153657
-  classDef work fill:#def6ef,color:#123f38,stroke:#409385
-  classDef option fill:#fff3da,color:#64420a,stroke:#cb9435
-  class L,W core
-  class B,E,P work
-  class C,D,G option
-```
-
-正式交付按 **任务 → 调研与 Idea → 方案决定 → 实验与失败案例 → 论文与图表 → 审稿与下一轮** 推进。四个角色随时可以发起补查、退回修改和复核。
-
 ## 简短启动方式
 
 > 使用 $wth-research-loop，调用四个 Agent 协同推进一篇论文。WORKSPACE = 【本机绝对路径或 SSH 主机及远程绝对路径】。四人共用该工作区，读取上游文件，在自己的目录交付并循环复核。按 CCF-A 流程从文献调研开始，先核查已有工作，再推进方法、实验、写作与独立复核。
