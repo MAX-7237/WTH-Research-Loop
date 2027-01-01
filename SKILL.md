@@ -9,7 +9,7 @@ description: 用 CCF-A 主导四 Agent 自主科研、方法迭代、实验和�
 
 本目录为技能根目录。先读 [共同规则](共同规则.md)，按顺序加载 ccf-humanization 和 ccf-common，再从角色导航打开实际 SKILL.md。CCF-A 决定科研流程，辅助技能只承担指定子任务。将科研产物保存在用户指定项目，技能目录仅存流程与索引。
 
-[架构图](README.md#科研架构) · [启动指令](Instruction)
+[架构图](WTH-Research-Loop.png) · [启动指令](Instruction)
 
 ## 算力选项
 
